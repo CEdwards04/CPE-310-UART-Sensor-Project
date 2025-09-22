@@ -47,20 +47,6 @@ This project uses **two TI Tiva C Series LaunchPad boards (TM4C123GH6PM)** to im
 
 ---
 
-## System Architecture
-[Temperature Sensor] [Motion Detector]
-| |
-(ADC0, GPIO) (GPIO Interrupt)
-| |
-┌───────────┐ ┌───────────┐
-| Monitor | UART1 | Controller| UART0 → Terminal
-| LaunchPad | -----> | LaunchPad | -----> (PC, PuTTY)
-└───────────┘ └───────────┘
-|
-LEDs (RGB)
-
----
-
 ## Development Notes
 - **MCU**: TI TM4C123GH6PM (Tiva C Series)  
 - **Communication**: UART1 (board-to-board), UART0 (controller-to-PC)  
